@@ -49,10 +49,8 @@
 18:25 - 19:25 60 牧野水杉大道 180 0
 22:25 - 00:00 0 大阪 0 0
 
-
-[^2]: hello world
-owheoirhewioh
-![img](https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/152.png)
+## 的士站上車位置
+![img](152.png)
 
 
 
