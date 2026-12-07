@@ -8,6 +8,7 @@
 
 # 12月11日（五）
 - 11:00　　鮨Hiro　➡[預約資料](#鮨Hiro預約資料)
+- 18:30　　Kawahara　➡[GoogleMap位置](https://maps.app.goo.gl/FTDxSd7imuT9iwof7)
 
 1. 大阪港站：海遊館（最新加入海獺）、天保山港灣村、浪速美食街 神保横丁
 2. 梅田站　：三大商場　阪神、阪急、大丸　最新商場　KITTE、Grand Front
