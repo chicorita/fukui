@@ -24,7 +24,7 @@ world
 - 09:00 - 09:30　黒門市場
 - 10:00 - 11:00　高島屋／Namba Park
 - 11:00 - 12:15　大戸屋（午餐）　➡[GoogleMap](https://maps.app.goo.gl/AEREtZavduMu5Fdd8)
-- 12:35 - 13:12　南海特急Rapit　➡[坐位資料](# 南海特急Rapit電子票【特急券】)
+- 12:35 - 13:12　南海特急Rapit　➡[坐位資料](#南海特急Rapit電子票【特急券】)
 - 13:12　　　　関西空港 T1
 - 15:15　　　　KIX - HKG　UO851
 
