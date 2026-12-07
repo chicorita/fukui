@@ -47,7 +47,10 @@
  
 
 # 鮨Hiro預約資料
-➡[Google Map 位置](https://maps.app.goo.gl/AEREtZavduMu5Fdd8)
+鮨ひろ 本店
+〒大阪市浪速区恵美須西３−２−６
+Osaka Metro 恵美須町站／動物園前站
+➡[Google Map 位置](https://maps.app.goo.gl/BsrxG53eVyJsvnvN6)
 ![鮨Hiro預約資料](sushi_hiro.png)
 
 # 南海特急Rapit電子票【特急券】
