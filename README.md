@@ -59,10 +59,14 @@
 〒大阪市浪速区恵美須西３−２−６\
 Osaka Metro 恵美須町站／動物園前站\
 ➡[Google Map 位置](https://maps.app.goo.gl/BsrxG53eVyJsvnvN6)
-![鮨Hiro預約資料](sushi_hiro.png)
+![預約資料](sushi_hiro.png)
 
 # 南海特急Rapit電子票【特急券】
-
+發車時間 ： 12:35\
+車廂號碼 ： 6\
+座位號碼 ： 13、14\
+９號月台發車
+![特急券](ticket.png)
 
 # 的士站上車位置
 ![img](s)
