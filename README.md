@@ -69,4 +69,9 @@ Osaka Metro 恵美須町站／動物園前站\
 ![特急券](ticket.png)
 
 # 的士站上車位置
-![img](s)
+![1](n1.jpg)
+![2](n2.jpg)
+![3](n3.jpg)
+![4](n4.jpg)
+![5](n5.jpg)
+![6](n6.jpg)
